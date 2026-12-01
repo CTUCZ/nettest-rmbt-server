@@ -149,7 +149,6 @@ Related materials
 * [Rust RMBT Test Server](https://github.com/rtr-nettest/open-rmbt-server)
 * [RMBT specification](https://www.netztest.at/doc/)
 * [RMBTws Client](https://github.com/rtr-nettest/rmbtws)
-* [CTU-NetTest/open-rmbt](https://github.com/CTUCZ/open-rmbt)
 * [RMBT C client (3<sup>rd</sup> party)](https://github.com/lwimmer/rmbt-client)  
 
 Get in Touch
