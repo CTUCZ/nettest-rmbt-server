@@ -1,9 +1,13 @@
-RMBT Test Server
-================
+C-based RMBT Test Server
+========================
 
-This project contains the RMBT Test Server for conducting measurements based on 
-the RMBT protocol. Clients can communicate either directly via TCP sockets or based on 
-the WebSocket protocol.
+This code is deprecated. New projects should migrate to the Rust server which can be found 
+at https://github.com/rtr-nettest/open-rmbt-server.
+
+
+> This project contains the C-implementation of the RMBT Test Server for conducting measurements based on 
+  the RMBT protocol. Clients can communicate either directly via TCP sockets or based on 
+  the WebSocket protocol.
 
 Prerequisites
 -------------
@@ -23,7 +27,7 @@ Generate the random file, your secret key and the server executable using
 > make all
 ```
 
-For production use, an optimized build can be generated using ```make server-prod```.
+An optimized build can be generated using ```make server-prod```.
 
 The server uses keys to authenticate clients, as specified in the RMBT protocol. These keys that 
 are loaded from the `secret.key` file at startup. Each line in this file contains the key as well 
@@ -142,7 +146,8 @@ the current version of the server software, e.g. ```v1.3.0```.
 Related materials
 -----------------
 
-* [RMBT specification]((https://github.com/rtr-nettest/rmbtws/RMBT_specification.md)
+* [Rust RMBT Test Server](https://github.com/rtr-nettest/open-rmbt-server)
+* [RMBT specification](https://www.netztest.at/doc/)
 * [RMBTws Client](https://github.com/rtr-nettest/rmbtws)
 * [CTU-NetTest/open-rmbt](https://github.com/CTUCZ/open-rmbt)
 * [RMBT C client (3<sup>rd</sup> party)](https://github.com/lwimmer/rmbt-client)  
@@ -157,7 +162,7 @@ Get in Touch
 License
 -------
 
-Copyright 2014-2021 Rundfunk und Telekom Regulierungs-GmbH (RTR-GmbH). This source code is licensed under the Apache license found in
+Copyright 2014-2026 Rundfunk und Telekom Regulierungs-GmbH (RTR-GmbH). This source code is licensed under the Apache license found in
 the [LICENSE.txt](https://github.com/rtr-nettest/rmbtws/blob/master/LICENSE.txt) file.
 The documentation to the project is licensed under the [CC BY-AT 3.0](https://creativecommons.org/licenses/by/3.0/at/deed.de_AT)
 license.
